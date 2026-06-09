@@ -207,13 +207,13 @@ priority_view["risk"] = (
 
 priority_view.columns = [
     "Asset ID",
-    "Predicted RUL (Cycles)",
+    "Predicted Remaining Useful Life - RUL (Cycles)",
     "Risk Level",
     "Maintenance Priority"
 ]
 
-priority_view["Predicted RUL (Cycles)"] = (
-    priority_view["Predicted RUL (Cycles)"]
+priority_view["Predicted Remaining Useful Life - RUL (Cycles)"] = (
+    priority_view["Predicted Remaining Useful Life - RUL (Cycles)"]
     .astype(str)
 )
 
@@ -308,7 +308,7 @@ with col2:
 
     st.success(
         f"""
-Predicted Remaining Useful Life
+Predicted Remaining Useful Life (RUL)
 
 {asset['predicted_rul']} Cycles
 """
