@@ -4,3 +4,6 @@ __pycache__/
 *.pyc
 .env
 .DS_Store
+temp_uploaded_file.txt
+Test-2.ipynb
+outputs/
